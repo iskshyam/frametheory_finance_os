@@ -1,3 +1,1 @@
-{"name":"frame-theory-finance-os","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","test":"node --experimental-strip-types --test lib/engine.test.ts"},
-"dependencies":{"next":"15.1.6","react":"19.0.0","react-dom":"19.0.0","@supabase/supabase-js":"2.47.10"},
-"devDependencies":{"typescript":"5.7.2","@types/node":"22.10.2","@types/react":"19.0.2","@types/react-dom":"19.0.2"}}
+{"name":"frame-theory-finance-os","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start","test":"node --experimental-strip-types --test lib/engine.test.ts"},"dependencies":{"@supabase/supabase-js":"2.47.10","next":"15.5.29","react":"19.2.9","react-dom":"19.2.9"},"devDependencies":{"@types/node":"22.10.2","@types/react":"19.0.2","@types/react-dom":"19.0.2","typescript":"5.7.2"}}
